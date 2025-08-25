@@ -1,0 +1,59 @@
+body * {
+  list-style: none;
+  /* border: 1px solid black; */
+  margin: 0;
+  padding: 0;
+  font-size: x-large;
+}
+.logo {
+  margin-right: auto;
+  font-size: xx-large;
+  border: 1px solid rgb(34, 34, 34);
+}
+.hero {
+  border-bottom: 1px solid rgb(233, 233, 233);
+}
+.hero-links {
+  display: flex;
+  color: rgb(67, 67, 67);
+  font-family: monospace;
+  font-size: large;
+  padding: 30px;
+  gap: 35px;
+}
+.hero-links * {
+  padding: 0 5px;
+}
+.right-hero {
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+}
+.pixel {
+  background-color: rgb(241, 241, 241);
+  width: 80px;
+  border: 3px outset rgb(220, 220, 220);
+  border-radius: 4%;
+  height: 80px;
+}
+.sketch-section {
+  display: flex;
+  margin: 70px auto;
+  border: 3px inset gray;
+  width: 550px;
+  height: 550px;
+  border-radius: 7px;
+  justify-content: center;
+  align-items: center;
+}
+.sketch-row,
+.sketch-column {
+  display: flex;
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+
+.sketch-column {
+  flex-direction: column;
+}
