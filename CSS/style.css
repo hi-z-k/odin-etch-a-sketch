@@ -39,7 +39,7 @@ body * {
 .sketch-section {
   display: flex;
   margin: 70px auto;
-  border: 3px inset gray;
+  border: 3px solid gray;
   width: 550px;
   height: 550px;
   border-radius: 7px;
@@ -47,13 +47,11 @@ body * {
   align-items: center;
 }
 .sketch-row,
-.sketch-column {
+.sketch-grid {
   display: flex;
-  justify-content: flex-start;
-  gap: 5px;
+  justify-content: center;
 }
 
-
-.sketch-column {
+.sketch-grid {
   flex-direction: column;
 }
